@@ -1,0 +1,8 @@
+streamlit
+pytesseract
+opencv-python
+pillow
+numpy
+pandas
+regex
+python-dateutil
